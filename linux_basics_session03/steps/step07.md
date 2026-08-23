@@ -5,7 +5,7 @@ import Quiz from "$components/Quiz.svelte";
 ## *cut*
 
 The `cut` command cuts out sections from each line of a file and writes the result to standard output. 
-It can be used to cut parts of a line by byte position, character and field (or columns). 
+It can be used to cut parts of a line by byte position, character and field (or column). 
 
 Basically the `cut` command slices the lines to extract some text.
 This command is generally used to extract columns/fields from a file using the `-f/--fields` argument followed by the number(s) of the column(s) of interest (the first column/field is numbered 1).
