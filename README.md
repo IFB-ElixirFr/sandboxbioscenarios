@@ -8,6 +8,7 @@
 - Linux - Basics- Session 02: https://sandboxbio.france-bioinformatique.fr/tutorials/?id=linux_basics_session02
 - Linux - Basics- Session 03: https://sandboxbio.france-bioinformatique.fr/tutorials/?id=linux_basics_session03
 - Linux - Basics- session 04: https://sandboxbio.france-bioinformatique.fr/tutorials/?id=linux_basics_session04
+- Linux - Basics- session 05: https://sandboxbio.france-bioinformatique.fr/tutorials/?id=linux_basics_session05
 
 ## Citation
 
