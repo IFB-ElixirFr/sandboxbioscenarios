@@ -5,7 +5,7 @@ import Quiz from "$components/Quiz.svelte";
 ## *cut*
 
 The `cut` command cuts out sections from each line of a file and writes the result to standard output. 
-It can be used to cut parts of a line by byte position, character and field (or columns). 
+It can be used to cut parts of a line by byte position, character and field (or column). 
 
 Basically the `cut` command slices the lines to extract some text.
 This command is generally used to extract columns/fields from a file using the `-f/--fields` argument followed by the number(s) of the column(s) of interest (the first column/field is numbered 1).
@@ -23,7 +23,7 @@ Multiple columns can be extracted using a comma between two column numbers or a 
 Try the extraction of the 3 first columns and the 5th one from the _SAOUHSC.bed_ file:
 
 ```bash
-cut -f 1-3,6 SAOUHSC.bed
+cut -f 1-3,5 SAOUHSC.bed
 ```
 
 If the file contains columns separated by alternative characters (*e.g.* `,`, `;`, `:`, `|`, ...), you can change the column/field delimiter thanks to the `-d` option. 

@@ -11,8 +11,7 @@ To experiment with the `cd` command, run the following commands:
 pwd
 cd /shared/data/bank/nr
 pwd
-cd ../homo_sapiens
-pwd 
+cd ../homo_sapiens 
 ```
 
 <Quiz id="step04_q1" choices={[
